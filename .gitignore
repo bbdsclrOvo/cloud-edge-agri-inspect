@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+
+# Project cache
+.last_network
+.deploy_hashes
+.deps_installed
+.deps_ok
+.last_map
+cloud/.deps_ok
+cloud/cloud.db
+cloud/uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
